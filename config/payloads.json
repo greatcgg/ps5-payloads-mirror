@@ -46,7 +46,8 @@
       "category": "Networking & Servers",
       "description": "Local DNS proxy server",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a",
-      "filename_template": "nanoDNS_{version}.elf"
+      "filename_template": "nanoDNS_{version}.elf",
+      "asset_pattern": "nanodns.elf"
     },
     {
       "id": "webkit-autoloader-installer",
