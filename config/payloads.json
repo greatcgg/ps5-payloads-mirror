@@ -1,0 +1,78 @@
+{
+  "name": "PS5 Payloads",
+  "icons_url": "icons.json",
+  "payloads": [
+    {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "repo": "EchoStretch/kstuff-ng",
+      "category": "System & Jailbreak",
+      "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b",
+      "filename_template": "kstuff-ng_{version}.elf"
+    },
+    {
+      "id": "ps5-syslang",
+      "name": "PS5 Syslang",
+      "repo": "owendswang/ps5-syslang",
+      "category": "Utilities & Tools",
+      "description": "Change the PS5 system language (Simplified Chinese build)",
+      "filename_template": "syslang-zh-Hans-{version}.elf",
+      "asset_pattern": "zh-Hans"
+    },
+    {
+      "id": "ps5upload",
+      "name": "ps5upload",
+      "repo": "phantomptr/ps5upload",
+      "category": "Networking & Servers",
+      "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
+      "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
+      "filename_template": "ps5upload_{version}.elf"
+    },
+    {
+      "id": "shadowmountplus",
+      "name": "ShadowMountPlus",
+      "repo": "drakmor/ShadowMountPlus",
+      "category": "Games",
+      "description": "A fully automated, background 'Auto-Mounter' payload for Jailbroken PlayStation 5 consoles.",
+      "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90",
+      "filename_template": "ShadowMountPlus_{version}.elf",
+      "extract_file": "shadowmountplus.elf"
+    },
+    {
+      "id": "nanodns",
+      "name": "nanoDNS",
+      "repo": "drakmor/nanoDNS",
+      "category": "Networking & Servers",
+      "description": "Local DNS proxy server",
+      "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a",
+      "filename_template": "nanoDNS_{version}.elf"
+    },
+    {
+      "id": "webkit-autoloader-installer",
+      "name": "WebKit-Autoloader-Installer",
+      "repo": "itsPLK/ps5-webkit-autoloader",
+      "category": "Loaders",
+      "description": "Installs WebKit Autoloader on homescreen (FW 7.00-13.60)",
+      "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7",
+      "filename_template": "WebKit-Autoloader-Installer_{version}.elf"
+    },
+    {
+      "id": "pldmgr",
+      "name": "pldmgr",
+      "repo": "itsPLK/ps5-payload-manager",
+      "category": "Utilities & Tools",
+      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
+      "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346",
+      "filename_template": "pldmgr_{version}.elf"
+    },
+    {
+      "id": "kraken-mount",
+      "name": "Kraken Mount",
+      "repo": "quer3q/kraken-mount",
+      "category": "Games",
+      "description": "Mount and manage PS5 games",
+      "filename_template": "kraken-mount_{version}.elf"
+    }
+  ]
+}
