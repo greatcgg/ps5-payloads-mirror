@@ -1,0 +1,93 @@
+name: Update payloads mirror
+
+on:
+  schedule:
+    # Every 6 hours (UTC).
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "config/**"
+      - "scripts/**"
+      - ".github/workflows/update.yml"
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: update-payloads-mirror
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      MIRROR_BASE_URL: https://github.com/${{ github.repository }}/releases/download/payloads-mirror/
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch latest upstream releases and regenerate index
+        run: python3 scripts/update.py
+
+      - name: Ensure mirror release exists
+        run: |
+          if ! gh release view payloads-mirror >/dev/null 2>&1; then
+            gh release create payloads-mirror \
+              --title "Payloads mirror" \
+              --notes "Mirrored payload assets; only the latest version of each payload is kept. Index: payloads_v2.json on the main branch."
+          fi
+
+      - name: Upload mirrored assets
+        run: |
+          shopt -s nullglob
+          assets=(dist/*.elf dist/*.bin dist/*.zip)
+          if ((${#assets[@]})); then
+            gh release upload payloads-mirror "${assets[@]}" --clobber
+          else
+            echo "No assets downloaded this run; nothing to upload."
+          fi
+
+      - name: Delete superseded assets of updated payloads
+        run: |
+          python3 - <<'PY'
+          import json, subprocess, sys
+          try:
+              summary = json.load(open("dist/update-summary.json"))
+          except FileNotFoundError:
+              sys.exit(0)
+          for result in summary["results"]:
+              old, new = result.get("old_filename"), result.get("new_filename")
+              if result["status"] == "updated" and old and new and old != new:
+                  print(f"Deleting superseded asset {old}")
+                  subprocess.run(
+                      ["gh", "release", "delete-asset", "payloads-mirror",
+                       old, "--yes"],
+                      check=False,  # already gone is fine
+                  )
+          PY
+
+      - name: Enable GitHub Pages (main branch, root)
+        continue-on-error: true
+        run: |
+          gh api -X POST "repos/${{ github.repository }}/pages" \
+            -f "source[branch]=main" -f "source[path]=/" || true
+
+      - name: Commit updated index
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add payloads_v2.json
+          if git diff --cached --quiet; then
+            echo "payloads_v2.json unchanged; nothing to commit."
+          else
+            git commit -m "Update payloads_v2.json"
+            git push
+          fi
