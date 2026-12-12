@@ -82,6 +82,41 @@ def api_get_json(url: str, token: str | None):
     raise UpdateError(f"GitHub API request failed: {last_error}")
 
 
+def cleanup_removed_assets(removed_filenames: list[str], token: str | None) -> None:
+    """Delete mirror-release assets of payloads dropped from the config.
+
+    Runs only inside GitHub Actions (GITHUB_REPOSITORY + token present).
+    Best effort: failures are warnings, never abort the update.
+    """
+    repo = os.environ.get("GITHUB_REPOSITORY")
+    if not removed_filenames or not repo or not token:
+        return
+    try:
+        release = api_get_json(
+            f"{API_BASE}/repos/{repo}/releases/tags/payloads-mirror", token)
+        assets = {a["name"]: a["id"] for a in release.get("assets", [])}
+        for name in removed_filenames:
+            asset_id = assets.get(name)
+            if asset_id is None:
+                continue
+            request = urllib.request.Request(
+                f"{API_BASE}/repos/{repo}/releases/assets/{asset_id}",
+                method="DELETE",
+                headers={
+                    "Accept": "application/vnd.github+json",
+                    "X-GitHub-Api-Version": "2022-11-28",
+                    "User-Agent": USER_AGENT,
+                    "Authorization": f"Bearer {token}",
+                },
+            )
+            with urllib.request.urlopen(request, timeout=30):
+                pass
+            print(f"[removed] deleted mirror asset {name}")
+    except Exception as exc:
+        print(f"warning: could not clean up removed assets: {exc}",
+              file=sys.stderr)
+
+
 def latest_stable_release(repo: str, token: str | None) -> dict:
     """First release in API order that is neither draft nor prerelease."""
     releases = api_get_json(f"{API_BASE}/repos/{repo}/releases?per_page=100", token)
@@ -360,6 +395,11 @@ def main(argv=None) -> int:
             json.dump({"counts": counts, "results": summary}, fh,
                       ensure_ascii=False, indent=2)
             fh.write("\n")
+
+    if not args.dry_run and not args.only:
+        removed = [entry["filename"] for pid, entry in existing.items()
+                   if pid not in known_ids and entry.get("filename")]
+        cleanup_removed_assets(removed, token)
 
     print(f"summary: new={counts['new']} updated={counts['updated']} "
           f"unchanged={counts['unchanged']} failed={counts['failed']}"

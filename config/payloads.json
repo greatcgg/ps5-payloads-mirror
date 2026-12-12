@@ -59,15 +59,6 @@
       "filename_template": "WebKit-Autoloader-Installer_{version}.elf"
     },
     {
-      "id": "pldmgr",
-      "name": "pldmgr",
-      "repo": "itsPLK/ps5-payload-manager",
-      "category": "Utilities & Tools",
-      "description": "A modern, web-based dashboard to easily manage, import, and automatically load payloads on your PS5.",
-      "icon_key": "450a56e0558f8df054e4b51487e370a87e88e139b354d435c64bb4eeaf593346",
-      "filename_template": "pldmgr_{version}.elf"
-    },
-    {
       "id": "kraken-mount",
       "name": "Kraken Mount",
       "repo": "quer3q/kraken-mount",

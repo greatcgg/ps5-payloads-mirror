@@ -10,7 +10,7 @@
 
 用户未另行指定时按以下规则维护（要改就改 `config/payloads.json` 或脚本）：
 
-- 收录范围：只收录自己监控项目中的 8 个：kstuff-ng、PS5 Syslang（简体中文版）、PS5Upload、ShadowMountPlus、nanoDNS、WebKit Autoloader、Payload Manager、Kraken Mount（Y2JB Autoloader 不收录，仍通过对话通知）。
+- 收录范围：只收录自己监控项目中的 7 个：kstuff-ng、PS5 Syslang（简体中文版）、PS5Upload、ShadowMountPlus、nanoDNS、WebKit Autoloader、Kraken Mount（Y2JB Autoloader 不收录，仍通过对话通知；Payload Manager 也不收录，见下）。
 - 版本选择：每个上游仓库取最新一个**非 prerelease、非 draft** 的 Release
   （按 GitHub 的 prerelease 标记判断，与版本号里带不带 beta 字样无关）。
 - 图标：先复用原版的 `icons.json` 与各条目的 `icon_key`（原版没有图标的
@@ -21,10 +21,10 @@
 - 失败处理：某个 payload 查不到/下载失败/附件选不准时保留它在索引里的旧条目，
   不中断整轮更新；全部失败时 workflow 报错。
 
-一处与原版的差异：`pldmgr` 在原版索引里 `source` 写的是 `itsPLK/pldmgr`，
-但 `source_direct` 实际来自 `itsPLK/ps5-payload-manager`。本仓库以
-`source_direct` 的仓库为准，配置与生成的 `source` 都是
-`itsPLK/ps5-payload-manager`。
+不收录 Payload Manager（pldmgr）：pldmgr 有防自更新劫持的硬规则，自定义源里
+名字/文件名以 pldmgr 开头的条目会被过滤、不显示，安装也被拦截，只有官方源的
+pldmgr 条目才显示。放进本镜像也不会出现，所以直接不收录；pldmgr 本体更新
+继续走官方源。
 
 ## 仓库结构
 
@@ -103,7 +103,7 @@ workflow 靠它删除被替代的旧附件。
    索引地址就是 `https://<用户名>.github.io/<仓库名>/payloads_v2.json`，
    `icons.json` 在同目录。
 3. Actions 页手动跑一次 `Update payloads mirror` workflow
-   （或等它每 6 小时自动跑）。它会：查 8 个上游、下载附件到 `dist/`、
+   （或等它每 6 小时自动跑）。它会：查 7 个上游、下载附件到 `dist/`、
    创建 `payloads-mirror` Release 并上传附件、删除旧版附件、
    把更新后的 `payloads_v2.json` 提交回 `main`。
 4. 跑完确认 Release 里附件齐全、Pages 上的 JSON 里 `url` 已换成本仓库地址，
