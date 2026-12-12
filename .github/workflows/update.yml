@@ -3,7 +3,7 @@ name: Update payloads mirror
 on:
   schedule:
     # Every 6 hours (UTC).
-    - cron: "0 */6 * * *"
+    - cron: "17 */6 * * *"
   workflow_dispatch:
   push:
     branches: [main]
