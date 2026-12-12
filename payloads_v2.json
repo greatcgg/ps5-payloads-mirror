@@ -107,11 +107,12 @@
       "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/nanoDNS_0.4.elf",
       "source": "https://github.com/drakmor/nanoDNS/releases",
       "source_direct": "https://github.com/drakmor/nanoDNS/releases/download/0.4/nanodns.elf",
+      "asset_pattern": "nanodns.elf",
       "description": "Local DNS proxy server",
       "last_update": "2026-08-04",
       "version": "0.4",
       "category": "Networking & Servers",
-      "checksum": "dcb845f3570771275b22b37534bf924a7f8ae219fb91ef00c6bccab85d1c2420",
+      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     }
   ]
