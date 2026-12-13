@@ -1,0 +1,9 @@
+Push-trigger fallback for mirror sync.
+GitHub Actions schedule events have not fired for this repository
+(2026-12-12 20:00, 12-13 02:17 / 08:17 / 14:17 Beijing, all missing),
+while push and manual triggers work reliably. When the 6-hour release
+monitor finds the mirror lagging behind upstream, it updates the line
+below and pushes, which triggers the update workflow via the
+scripts/** path filter.
+
+last-trigger: 2026-12-13 16:42 Asia/Shanghai (mirror ps5upload v13.1.32, upstream v13.1.35)
