@@ -3,6 +3,20 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng_v1.05.elf",
+      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.05.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
+      "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+      "last_update": "2026-12-16",
+      "version": "v1.05",
+      "category": "System & Jailbreak",
+      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v13.1.38.elf",
@@ -30,20 +44,6 @@
       "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642"
     },
     {
-      "id": "ps5-syslang",
-      "name": "PS5 Syslang",
-      "filename": "syslang-zh-Hans-v0.4.elf",
-      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/syslang-zh-Hans-v0.4.elf",
-      "source": "https://github.com/owendswang/ps5-syslang/releases",
-      "source_direct": "https://github.com/owendswang/ps5-syslang/releases/download/v0.4/syslang-zh-Hans-v0.4.elf",
-      "asset_pattern": "zh-Hans",
-      "description": "Change the PS5 system language (Simplified Chinese build)",
-      "last_update": "2026-12-10",
-      "version": "v0.4",
-      "category": "Utilities & Tools",
-      "checksum": "21a76d605cc8637b4d7f12e4cbccd3b1e5a0edbdc3e10be0579819d6f5fdc19d"
-    },
-    {
       "id": "webkit-autoloader-installer",
       "name": "WebKit-Autoloader-Installer",
       "filename": "WebKit-Autoloader-Installer_v0.9.0.elf",
@@ -56,20 +56,6 @@
       "category": "Loaders",
       "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
-    },
-    {
-      "id": "kstuff-ng",
-      "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.04.elf",
-      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.04.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.04/kstuff.elf",
-      "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
-      "last_update": "2026-12-04",
-      "version": "v1.04",
-      "category": "System & Jailbreak",
-      "checksum": "e026e08c000faba8a9efc22e37380f689f4978133ed2bfaff7f2f7d863bb0d00",
-      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "shadowmountplus",
@@ -85,6 +71,20 @@
       "category": "Games",
       "checksum": "8755172ec9bef1bff5453ea75606e0caf7c41b5963f94f5a1087e7e8c6d9b1bd",
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
+    },
+    {
+      "id": "ps5-syslang",
+      "name": "PS5 Syslang",
+      "filename": "syslang-zh-Hans-v0.3.elf",
+      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/syslang-zh-Hans-v0.3.elf",
+      "source": "https://github.com/owendswang/ps5-syslang/releases",
+      "source_direct": "https://github.com/owendswang/ps5-syslang/releases/download/v0.3/syslang-zh-Hans-v0.3.elf",
+      "asset_pattern": "zh-Hans",
+      "description": "Change the PS5 system language (Simplified Chinese build)",
+      "last_update": "2026-10-18",
+      "version": "v0.3",
+      "category": "Utilities & Tools",
+      "checksum": "9a5c270219aae9e3df64f03f487da2c3f1c5613026fb04ee6077cf75881874ba"
     },
     {
       "id": "nanodns",
