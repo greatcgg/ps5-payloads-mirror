@@ -19,15 +19,15 @@
     {
       "id": "kraken-mount",
       "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.6.0.elf",
-      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.0.elf",
+      "filename": "kraken-mount_v0.6.1.elf",
+      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.1.elf",
       "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.0/kraken-mount.elf",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.1/kraken-mount.elf",
       "description": "Mount and manage PS5 games",
-      "last_update": "2026-12-19",
-      "version": "v0.6.0",
+      "last_update": "2026-12-22",
+      "version": "v0.6.1",
       "category": "Games",
-      "checksum": "a537692f940034c70371f72fada42314cddecc1500140fe1cf9df60b4f77bf83"
+      "checksum": "7fcc34278ff285a813abdcd068cf5b2e15a1fd6a97e9c808561ee6be7d0a640c"
     },
     {
       "id": "kstuff-ng",
@@ -98,7 +98,7 @@
       "last_update": "2026-08-04",
       "version": "0.4",
       "category": "Networking & Servers",
-      "checksum": "fcfb7d47c3b295560ea1603dc015f7c4950353ef0faca16428bd425680ef1fc5",
+      "checksum": "fea649cea7546eab716b571226fb3f7038f60087cf1fca24c33aa843c4761ab1",
       "icon_key": "f91480330373f6c7000f747adff3403d77660640911508519852561c3314205a"
     }
   ]
