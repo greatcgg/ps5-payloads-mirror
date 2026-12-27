@@ -3,6 +3,21 @@
   "icons_url": "icons.json",
   "payloads": [
     {
+      "id": "kstuff-ng",
+      "name": "kstuff-ng",
+      "filename": "kstuff-ng_v1.06.elf",
+      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.06.elf",
+      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
+      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.06/kstuff.elf",
+      "asset_pattern": "kstuff.elf",
+      "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
+      "last_update": "2026-12-26",
+      "version": "v1.06",
+      "category": "System & Jailbreak",
+      "checksum": "6dc551d67cbdf35fcaa5bf7f6f23c69e41b0304ebad8f32c5c5a19f1563663e3",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
+    },
+    {
       "id": "ps5upload",
       "name": "ps5upload",
       "filename": "ps5upload_v14.0.10.elf",
@@ -58,20 +73,6 @@
       "category": "Games",
       "checksum": "ae28a25402ffa3d11edf0de835aab052d2514ac7b1a4b0a50c38ddb853b5986e",
       "icon_key": "2d83b692b57d424d0165cad9be37d9e0abe47a17dca0d7c6b9c05c30c4a0ab90"
-    },
-    {
-      "id": "kstuff-ng",
-      "name": "kstuff-ng",
-      "filename": "kstuff-ng_v1.05.elf",
-      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kstuff-ng_v1.05.elf",
-      "source": "https://github.com/EchoStretch/kstuff-ng/releases",
-      "source_direct": "https://github.com/EchoStretch/kstuff-ng/releases/download/v1.05/kstuff.elf",
-      "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
-      "last_update": "2026-12-16",
-      "version": "v1.05",
-      "category": "System & Jailbreak",
-      "checksum": "9eaf97eb17fe570ae8d30d553ff4b980252304ee06826070a5c565245e20bdcf",
-      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b"
     },
     {
       "id": "webkit-autoloader-installer",
