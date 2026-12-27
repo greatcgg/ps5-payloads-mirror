@@ -9,7 +9,8 @@
       "category": "System & Jailbreak",
       "description": "Next-generation kstuff with FPKG support (FW 1.00-13.60)",
       "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b",
-      "filename_template": "kstuff-ng_{version}.elf"
+      "filename_template": "kstuff-ng_{version}.elf",
+      "asset_pattern": "kstuff.elf"
     },
     {
       "id": "ps5-syslang",
