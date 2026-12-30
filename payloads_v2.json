@@ -17,6 +17,19 @@
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0"
     },
     {
+      "id": "kraken-mount",
+      "name": "Kraken Mount",
+      "filename": "kraken-mount_v0.6.5.elf",
+      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.5.elf",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.5/kraken-mount.elf",
+      "description": "Mount and manage PS5 games",
+      "last_update": "2026-12-30",
+      "version": "v0.6.5",
+      "category": "Games",
+      "checksum": "5584b31e0768d5ce2ff32e262fbc3610058c7a87521a5aadfdcb79f6719f7e98"
+    },
+    {
       "id": "webkit-autoloader-installer",
       "name": "WebKit-Autoloader-Installer",
       "filename": "WebKit-Autoloader-Installer_v0.9.1.elf",
@@ -29,19 +42,6 @@
       "category": "Loaders",
       "checksum": "ef36d77f5bc83fca3a580326c6cef74820b96321578d7d344ec246f858271904",
       "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
-    },
-    {
-      "id": "kraken-mount",
-      "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.6.4.elf",
-      "url": "https://github.com/greatcgg/ps5-payloads-mirror/releases/download/payloads-mirror/kraken-mount_v0.6.4.elf",
-      "source": "https://github.com/quer3q/kraken-mount/releases",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.6.4/kraken-mount.elf",
-      "description": "Mount and manage PS5 games",
-      "last_update": "2026-12-27",
-      "version": "v0.6.4",
-      "category": "Games",
-      "checksum": "8b9fa93dc980b2db3f26bb2b8c39aff7e817b48885d3c1ca77e4677ea793a7bc"
     },
     {
       "id": "kstuff-ng",
